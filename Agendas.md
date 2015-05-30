@@ -12,9 +12,16 @@ For those new to programming, complete lessons 1-4 (and 5 if you have time) in t
 For those experienced with Java, skim these lessons so that you can answer questions from others if needed.
 
 ## 5/30/15
-* Wheel reset logic and steering/movement classes
-* Write a program that keeps the robot going straight using Gyro Sensor readings
-* Write a program that makes the robot turn right
-* Write a program that makes the robot turn left
+**Don't forget your laptops!**
+* Fix minor mistake in setting up IDE (my fault, but there's an easy fix!)
+* Introduce leJOS
+* Assign and start working on test programs
+
+### Homework
+#### New to programming before we started
+Complete Udacity lessons from where you left off up to at least 7.3 (but finish all lessons and the Course Assessment if you have time). You do **NOT** need to do the Final Project, unless you want to do so for interest.
+
+#### Already experienced
+Get acquainted with the [leJOS API](http://www.lejos.org/ev3/docs/).
 
 Agendas for future meetings to be announced...
