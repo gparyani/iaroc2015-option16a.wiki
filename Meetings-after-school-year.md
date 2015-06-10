@@ -13,7 +13,7 @@ Gaurav Paryani: Yes/No <br />
 Scott Kim: Yes/No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
-Brenda Thayillam: Yes/No <br />
+Brenda Thayillam: Yes <br />
 Richard Mao: Yes/No <br />
 </td>
 <!-- 5:00 PM to 7:00 PM -->
@@ -22,7 +22,7 @@ Gaurav Paryani: Yes/No <br />
 Scott Kim: Yes/No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
-Brenda Thayillam: Yes/No <br />
+Brenda Thayillam: Yes <br />
 Richard Mao: Yes/No <br />
 </td>
 </tr>
@@ -34,7 +34,7 @@ Gaurav Paryani: Yes/No <br />
 Scott Kim: Yes/No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
-Brenda Thayillam: Yes/No <br />
+Brenda Thayillam: No <br />
 Richard Mao: Yes/No <br />
 </td>
 <!-- 5:00 PM to 7:00 PM -->
@@ -43,7 +43,7 @@ Gaurav Paryani: Yes/No <br />
 Scott Kim: Yes/No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
-Brenda Thayillam: Yes/No <br />
+Brenda Thayillam: No <br />
 Richard Mao: Yes/No <br />
 </td>
 </tr>
@@ -55,7 +55,7 @@ Gaurav Paryani: Yes/No <br />
 Scott Kim: Yes/No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
-Brenda Thayillam: Yes/No <br />
+Brenda Thayillam: No <br />
 Richard Mao: Yes/No <br />
 </td>
 <!-- 5:00 PM to 7:00 PM -->
@@ -64,7 +64,7 @@ Gaurav Paryani: Yes/No <br />
 Scott Kim: Yes/No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
-Brenda Thayillam: Yes/No <br />
+Brenda Thayillam: Yes <br />
 Richard Mao: Yes/No <br />
 </td>
 </tr>
@@ -76,7 +76,7 @@ Gaurav Paryani: Yes/No <br />
 Scott Kim: Yes/No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
-Brenda Thayillam: Yes/No <br />
+Brenda Thayillam: Yes <br />
 Richard Mao: Yes/No <br />
 </td>
 <!-- 5:00 PM to 7:00 PM -->
@@ -85,7 +85,7 @@ Gaurav Paryani: Yes/No <br />
 Scott Kim: Yes/No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
-Brenda Thayillam: Yes/No <br />
+Brenda Thayillam: Yes <br />
 Richard Mao: Yes/No <br />
 </td>
 </tr>
@@ -97,7 +97,7 @@ Gaurav Paryani: Yes/No <br />
 Scott Kim: Yes/No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
-Brenda Thayillam: Yes/No <br />
+Brenda Thayillam: Yes <br />
 Richard Mao: Yes/No <br />
 </td>
 <!-- 5:00 PM to 7:00 PM -->
@@ -106,7 +106,7 @@ Gaurav Paryani: Yes/No <br />
 Scott Kim: Yes/No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
-Brenda Thayillam: Yes/No <br />
+Brenda Thayillam: Yes <br />
 Richard Mao: Yes/No <br />
 </td>
 </tr>
@@ -118,7 +118,7 @@ Gaurav Paryani: Yes/No <br />
 Scott Kim: Yes/No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
-Brenda Thayillam: Yes/No <br />
+Brenda Thayillam: Yes <br />
 Richard Mao: Yes/No <br />
 </td>
 <!-- 5:00 PM to 7:00 PM -->
@@ -127,7 +127,7 @@ Gaurav Paryani: Yes/No <br />
 Scott Kim: Yes/No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
-Brenda Thayillam: Yes/No <br />
+Brenda Thayillam: Yes <br />
 Richard Mao: Yes/No <br />
 </td>
 </tr>
