@@ -66,7 +66,7 @@ Gaurav Paryani: Yes/No <br />
 Scott Kim: Yes/No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
-Brenda Thayillam: Yes <br />
+Brenda Thayillam: No <br />
 Richard Mao: Yes/No <br />
 </td>
 </tr>
