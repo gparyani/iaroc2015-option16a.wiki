@@ -12,7 +12,7 @@ In the below table, please change "Yes/No" to "Yes" or "No" depending on whether
 <!-- 11:30 AM to 1:30 PM -->
 <td>
 Gaurav Paryani: Yes/No <br />
-Scott Kim: Yes/No <br />
+Scott Kim: No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: Yes <br />
@@ -21,7 +21,7 @@ Richard Mao: Yes/No <br />
 <!-- 5:00 PM to 7:00 PM -->
 <td>
 Gaurav Paryani: Yes/No <br />
-Scott Kim: Yes/No <br />
+Scott Kim: Yes <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: Yes <br />
@@ -33,7 +33,7 @@ Richard Mao: Yes/No <br />
 <!-- 11:30 AM to 1:30 PM -->
 <td>
 Gaurav Paryani: Yes/No <br />
-Scott Kim: Yes/No <br />
+Scott Kim: No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: No <br />
@@ -42,7 +42,7 @@ Richard Mao: Yes/No <br />
 <!-- 5:00 PM to 7:00 PM -->
 <td>
 Gaurav Paryani: Yes/No <br />
-Scott Kim: Yes/No <br />
+Scott Kim: Yes <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: No <br />
@@ -54,7 +54,7 @@ Richard Mao: Yes/No <br />
 <!-- 11:30 AM to 1:30 PM -->
 <td>
 Gaurav Paryani: Yes/No <br />
-Scott Kim: Yes/No <br />
+Scott Kim: No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: No <br />
@@ -63,7 +63,7 @@ Richard Mao: Yes/No <br />
 <!-- 5:00 PM to 7:00 PM -->
 <td>
 Gaurav Paryani: Yes/No <br />
-Scott Kim: Yes/No <br />
+Scott Kim: Yes <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: No <br />
@@ -75,7 +75,7 @@ Richard Mao: Yes/No <br />
 <!-- 11:30 AM to 1:30 PM -->
 <td>
 Gaurav Paryani: Yes/No <br />
-Scott Kim: Yes/No <br />
+Scott Kim: No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: Yes <br />
@@ -84,7 +84,7 @@ Richard Mao: Yes/No <br />
 <!-- 5:00 PM to 7:00 PM -->
 <td>
 Gaurav Paryani: Yes/No <br />
-Scott Kim: Yes/No <br />
+Scott Kim: Yes <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: Yes <br />
@@ -96,7 +96,7 @@ Richard Mao: Yes/No <br />
 <!-- 11:30 AM to 1:30 PM -->
 <td>
 Gaurav Paryani: Yes/No <br />
-Scott Kim: Yes/No <br />
+Scott Kim: No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: Yes <br />
@@ -105,7 +105,7 @@ Richard Mao: Yes/No <br />
 <!-- 5:00 PM to 7:00 PM -->
 <td>
 Gaurav Paryani: Yes/No <br />
-Scott Kim: Yes/No <br />
+Scott Kim: Yes <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: Yes <br />
@@ -117,7 +117,7 @@ Richard Mao: Yes/No <br />
 <!-- 11:30 AM to 1:30 PM -->
 <td>
 Gaurav Paryani: Yes/No <br />
-Scott Kim: Yes/No <br />
+Scott Kim: No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: Yes <br />
@@ -126,10 +126,10 @@ Richard Mao: Yes/No <br />
 <!-- 5:00 PM to 7:00 PM -->
 <td>
 Gaurav Paryani: Yes/No <br />
-Scott Kim: Yes/No <br />
+Scott Kim: Yes <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
-Brenda Thayillam: Yes <br />
+Brenda Thayilam: Yes <br />
 Richard Mao: Yes/No <br />
 </td>
 </tr>
