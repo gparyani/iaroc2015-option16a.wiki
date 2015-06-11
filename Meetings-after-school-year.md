@@ -16,7 +16,7 @@ Scott Kim: No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: Yes <br />
-Richard Mao: Yes/No <br />
+Richard Mao: Yes <br />
 </td>
 <!-- 5:00 PM to 7:00 PM -->
 <td>
@@ -25,7 +25,7 @@ Scott Kim: Yes <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: Yes <br />
-Richard Mao: Yes/No <br />
+Richard Mao: No <br />
 </td>
 </tr>
 <tr>
@@ -37,7 +37,7 @@ Scott Kim: No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: No <br />
-Richard Mao: Yes/No <br />
+Richard Mao: Yes <br />
 </td>
 <!-- 5:00 PM to 7:00 PM -->
 <td>
@@ -46,7 +46,7 @@ Scott Kim: Yes <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: No <br />
-Richard Mao: Yes/No <br />
+Richard Mao: No <br />
 </td>
 </tr>
 <tr>
@@ -79,7 +79,7 @@ Scott Kim: No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: Yes <br />
-Richard Mao: Yes/No <br />
+Richard Mao: Yes <br />
 </td>
 <!-- 5:00 PM to 7:00 PM -->
 <td>
@@ -88,7 +88,7 @@ Scott Kim: Yes <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: Yes <br />
-Richard Mao: Yes/No <br />
+Richard Mao: No <br />
 </td>
 </tr>
 <tr>
@@ -100,7 +100,7 @@ Scott Kim: No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: Yes <br />
-Richard Mao: Yes/No <br />
+Richard Mao: Yes <br />
 </td>
 <!-- 5:00 PM to 7:00 PM -->
 <td>
@@ -109,7 +109,7 @@ Scott Kim: Yes <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: Yes <br />
-Richard Mao: Yes/No <br />
+Richard Mao: No <br />
 </td>
 </tr>
 <tr>
@@ -121,7 +121,7 @@ Scott Kim: No <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayillam: Yes <br />
-Richard Mao: Yes/No <br />
+Richard Mao: Yes <br />
 </td>
 <!-- 5:00 PM to 7:00 PM -->
 <td>
@@ -130,7 +130,7 @@ Scott Kim: Yes <br />
 Katie Wang: Yes/No <br />
 Anna Wang: Yes/No <br />
 Brenda Thayilam: Yes <br />
-Richard Mao: Yes/No <br />
+Richard Mao: No <br />
 </td>
 </tr>
 </tbody>
