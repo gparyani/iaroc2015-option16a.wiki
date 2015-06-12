@@ -14,7 +14,7 @@ In the below table, please change "Yes/No" to "Yes" or "No" depending on whether
 Gaurav Paryani: Yes/No <br />
 Scott Kim: No <br />
 Katie Wang: Yes/No <br />
-Anna Wang: Yes/No <br />
+Anna Wang: No <br />
 Brenda Thayillam: Yes <br />
 Richard Mao: Yes <br />
 </td>
@@ -23,7 +23,7 @@ Richard Mao: Yes <br />
 Gaurav Paryani: Yes/No <br />
 Scott Kim: Yes <br />
 Katie Wang: Yes/No <br />
-Anna Wang: Yes/No <br />
+Anna Wang: No <br />
 Brenda Thayillam: Yes <br />
 Richard Mao: No <br />
 </td>
@@ -35,7 +35,7 @@ Richard Mao: No <br />
 Gaurav Paryani: Yes/No <br />
 Scott Kim: No <br />
 Katie Wang: Yes/No <br />
-Anna Wang: Yes/No <br />
+Anna Wang: No <br />
 Brenda Thayillam: No <br />
 Richard Mao: Yes <br />
 </td>
@@ -44,7 +44,7 @@ Richard Mao: Yes <br />
 Gaurav Paryani: Yes/No <br />
 Scott Kim: Yes <br />
 Katie Wang: Yes/No <br />
-Anna Wang: Yes/No <br />
+Anna Wang: Yes <br />
 Brenda Thayillam: No <br />
 Richard Mao: No <br />
 </td>
@@ -56,7 +56,7 @@ Richard Mao: No <br />
 Gaurav Paryani: Yes/No <br />
 Scott Kim: No <br />
 Katie Wang: Yes/No <br />
-Anna Wang: Yes/No <br />
+Anna Wang: Yes <br />
 Brenda Thayillam: No <br />
 Richard Mao: Yes/No <br />
 </td>
@@ -65,7 +65,7 @@ Richard Mao: Yes/No <br />
 Gaurav Paryani: Yes/No <br />
 Scott Kim: Yes <br />
 Katie Wang: Yes/No <br />
-Anna Wang: Yes/No <br />
+Anna Wang: Yes <br />
 Brenda Thayillam: No <br />
 Richard Mao: Yes/No <br />
 </td>
@@ -77,7 +77,7 @@ Richard Mao: Yes/No <br />
 Gaurav Paryani: Yes/No <br />
 Scott Kim: No <br />
 Katie Wang: Yes/No <br />
-Anna Wang: Yes/No <br />
+Anna Wang: Yes <br />
 Brenda Thayillam: Yes <br />
 Richard Mao: Yes <br />
 </td>
@@ -86,7 +86,7 @@ Richard Mao: Yes <br />
 Gaurav Paryani: Yes/No <br />
 Scott Kim: Yes <br />
 Katie Wang: Yes/No <br />
-Anna Wang: Yes/No <br />
+Anna Wang: Yes <br />
 Brenda Thayillam: Yes <br />
 Richard Mao: No <br />
 </td>
@@ -98,7 +98,7 @@ Richard Mao: No <br />
 Gaurav Paryani: Yes/No <br />
 Scott Kim: No <br />
 Katie Wang: Yes/No <br />
-Anna Wang: Yes/No <br />
+Anna Wang: No <br />
 Brenda Thayillam: Yes <br />
 Richard Mao: Yes <br />
 </td>
@@ -107,7 +107,7 @@ Richard Mao: Yes <br />
 Gaurav Paryani: Yes/No <br />
 Scott Kim: Yes <br />
 Katie Wang: Yes/No <br />
-Anna Wang: Yes/No <br />
+Anna Wang: Yes <br />
 Brenda Thayillam: Yes <br />
 Richard Mao: No <br />
 </td>
@@ -119,7 +119,7 @@ Richard Mao: No <br />
 Gaurav Paryani: Yes/No <br />
 Scott Kim: No <br />
 Katie Wang: Yes/No <br />
-Anna Wang: Yes/No <br />
+Anna Wang: No <br />
 Brenda Thayillam: Yes <br />
 Richard Mao: Yes <br />
 </td>
@@ -128,7 +128,7 @@ Richard Mao: Yes <br />
 Gaurav Paryani: Yes/No <br />
 Scott Kim: Yes <br />
 Katie Wang: Yes/No <br />
-Anna Wang: Yes/No <br />
+Anna Wang: Yes <br />
 Brenda Thayilam: Yes <br />
 Richard Mao: No <br />
 </td>
