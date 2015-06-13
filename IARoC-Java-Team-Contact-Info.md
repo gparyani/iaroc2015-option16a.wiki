@@ -24,6 +24,6 @@ Please add your respective email and phone number by inserting your info next to
 * Phone Number:
 * Email:   
 
-Richard Mao:
+#### Richard Mao
 * Phone Number:
 * Email:
