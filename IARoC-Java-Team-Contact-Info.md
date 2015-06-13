@@ -25,5 +25,5 @@ Please add your respective email and phone number by inserting your info next to
 * Email:   
 
 #### Richard Mao
-* Phone Number:
-* Email:
+* Phone Number: 858-405-1230
+* Email: richard.mao.123@gmail.com
