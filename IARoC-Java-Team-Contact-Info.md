@@ -1,22 +1,26 @@
 Please add your respective email and phone number by inserting your info next to its category. (Please don't edit anything else!) Please have this done by 6/15/15 so that we may better communicate effectively with each other. Thanks!
 
- Scott Kim:
-* Phone Number:858-525-5407
+#### Harish Paryani
+* Phone Number: 858-842-7511
+* Email: harishparyani@gmail.com
+
+#### Scott Kim
+* Phone Number: 858-525-5407
 * Email: scott.min.kim@gmail.com  
 
-Guarav Paryani:
-* Phone Number:
-* E-mail:  
+#### Gaurav Paryani
+* Phone Number: 760-653-1400
+* Email: gparyani@live.com
 
-Katie Wang:
+#### Katie Wang
 * Phone Number:
 * Email:  
 
-Anna Wang:
+#### Anna Wang
 * Phone Number:
 * Email:
 
-Brenda Thayillam:
+#### Brenda Thayillam
 * Phone Number:
 * Email:   
 
