@@ -13,8 +13,8 @@ Please add your respective email and phone number by inserting your info next to
 * Email: gparyani@live.com
 
 #### Katie Wang
-* Phone Number:
-* Email:  
+* Phone Number: (858)465-9329
+* Email:  kteebethw@gmail.com
 
 #### Anna Wang
 * Phone Number:
