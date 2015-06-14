@@ -17,8 +17,8 @@ Please add your respective email and phone number by inserting your info next to
 * Email:  kteebethw@gmail.com
 
 #### Anna Wang
-* Phone Number:
-* Email:
+* Phone Number: (858)668-8897
+* Email: annawang924@gmail.com
 
 #### Brenda Thayillam
 * Phone Number:
