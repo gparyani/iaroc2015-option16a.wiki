@@ -14,7 +14,7 @@ Each student is expected to attend at least one 4-hour time slot **every day**. 
 ####Indicate your session times here
 - Scott Kim: 1-9 odd
 - Gaurav Paryani: 1, 2-8 even, 9
-- Brenda Thayillam: 3,7,9
+- Brenda Thayillam: 1,3,7,9
 - Anna Wang: 1, ..., 9
 - Katie Wang: 1, ..., 9
 - Richard Mao: 1, ..., 9
