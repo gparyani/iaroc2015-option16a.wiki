@@ -12,7 +12,7 @@ Each student is expected to attend at least one 4-hour time slot **every day**. 
 9. Friday, June 26, 2015 1-5 PM **(mandatory)**
 
 ####Indicate your session times here
-- Scott Kim: 1, ..., 9
+- Scott Kim: 1-9 odd
 - Gaurav Paryani: 1, 2-8 even, 9
 - Brenda Thayillam: 1, ..., 9
 - Anna Wang: 1, ..., 9
