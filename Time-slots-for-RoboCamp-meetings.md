@@ -16,5 +16,5 @@ Each student is expected to attend at least one 4-hour time slot **every day**. 
 - Gaurav Paryani: 1, 2-8 even, 9
 - Brenda Thayillam: 1,3,7,9
 - Anna Wang: 1, 3, 7, 9
-- Katie Wang: 1, ..., 9
+- Katie Wang: 7,9
 - Richard Mao: 1, ..., 9
